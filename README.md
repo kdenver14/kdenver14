@@ -34,4 +34,12 @@
     <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/denver2714/denver2714/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/pacman-contribution-graph-dark.svg">
+    <img src="./profile/pacman-contribution-graph.svg" width="100%" alt="Pac-Man and ghosts moving through my GitHub contribution calendar" />
+  </picture>
+</div>
+
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3F6FB3&height=120&section=footer&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=60" width="100%"/>
