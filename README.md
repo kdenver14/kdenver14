@@ -29,9 +29,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/denver2714/denver2714/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/denver2714/denver2714/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/denver2714/denver2714/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/denver2714/denver2714/output/github-contribution-grid-snake-dark.svg#svgView(viewBox(-16,-52,880,192))">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/denver2714/denver2714/output/github-contribution-grid-snake.svg#svgView(viewBox(-16,-52,880,192))">
+    <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/denver2714/denver2714/output/github-contribution-grid-snake.svg#svgView(viewBox(-16,-52,880,192))">
   </picture>
 </div>
 <div align="center">
